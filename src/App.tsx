@@ -33,6 +33,30 @@ const features = [
   },
 ];
 
+const pricingPlans = [
+  {
+    name: "Free",
+    price: "€0",
+    description: "Perfect om te starten en de basis van Launchly te ontdekken.",
+    cta: "Start gratis",
+    featured: false,
+  },
+  {
+    name: "Pro",
+    price: "€29",
+    description: "Voor teams die sneller willen schalen met geavanceerde workflows.",
+    cta: "Kies Pro",
+    featured: true,
+  },
+  {
+    name: "Enterprise",
+    price: "Op aanvraag",
+    description: "Maatwerk voor grote organisaties met security- en supportvereisten.",
+    cta: "Contact sales",
+    featured: false,
+  },
+];
+
 export default function App() {
   return (
     <div className="min-h-screen bg-white text-gray-900 font-sans">
@@ -112,6 +136,42 @@ export default function App() {
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{feature.title}</h3>
                 <p className="text-gray-500 text-sm leading-relaxed">{feature.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section id="pricing" className="py-24 px-6 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Transparante prijzen</h2>
+            <p className="text-gray-500 max-w-lg mx-auto">
+              Kies een plan dat past bij de fase van jouw team. Upgrade wanneer je groeit.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8">
+            {pricingPlans.map((plan) => (
+              <div
+                key={plan.name}
+                className={`rounded-2xl border bg-white p-8 transition-all duration-200 hover:shadow-xl hover:shadow-gray-100 hover:-translate-y-1 ${
+                  plan.featured ? "border-indigo-200 shadow-lg shadow-indigo-100" : "border-gray-100"
+                }`}
+              >
+                <p className="text-sm font-semibold text-indigo-600 mb-3">{plan.name}</p>
+                <p className="text-4xl font-extrabold tracking-tight mb-4">{plan.price}</p>
+                <p className="text-sm text-gray-500 leading-relaxed mb-8">{plan.description}</p>
+                <a
+                  href={plan.name === "Enterprise" ? "#contact" : "#signup"}
+                  className={`inline-flex items-center justify-center w-full rounded-xl px-5 py-3 text-sm font-semibold transition-colors ${
+                    plan.featured
+                      ? "bg-indigo-600 text-white hover:bg-indigo-700"
+                      : "bg-white text-gray-700 border border-gray-200 hover:border-gray-300 hover:bg-gray-50"
+                  }`}
+                >
+                  {plan.cta}
+                </a>
               </div>
             ))}
           </div>
