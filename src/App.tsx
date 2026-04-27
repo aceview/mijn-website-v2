@@ -147,7 +147,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Transparante prijzen</h2>
-            <p className="text-gray-500 max-w-lg mx-auto">
+            <p className="text-gray-500 text-center max-w-lg mx-auto">
               Kies een plan dat past bij de fase van jouw team. Upgrade wanneer je groeit.
             </p>
           </div>
