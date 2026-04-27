@@ -147,11 +147,9 @@ export default function App() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Transparante prijzen</h2>
-            <p
-              className="text-gray-500 text-center leading-relaxed max-w-xl mx-auto"
-              style={{ textWrap: "balance", hyphens: "none" }}
-            >
-              Kies een plan dat past bij de fase van jouw team. Upgrade wanneer je groeit.
+            <p className="text-gray-500 text-center leading-relaxed max-w-2xl mx-auto">
+              <span className="block">Kies een plan dat past bij de fase van jouw team.</span>
+              <span className="block">Upgrade wanneer je groeit.</span>
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
