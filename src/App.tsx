@@ -121,7 +121,10 @@ export default function App() {
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
               Everything you need to launch
             </h2>
-            <p className="text-gray-500 max-w-lg mx-auto">
+            <p
+              className="text-gray-500 text-center leading-relaxed max-w-xl mx-auto"
+              style={{ textWrap: "balance", hyphens: "none" }}
+            >
               One platform. Every tool your team needs from day one to scale.
             </p>
           </div>
